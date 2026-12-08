@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+
+  <title>QuizVerse | Challenge Your Mind</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+  <header>
+    <div class="brand">
+      <div class="logo">✦</div>
+      Quiz<span class="gradient">Verse</span>
+    </div>
+    <div class="top-note">⚡ Think fast. Learn more.</div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <section id="home" class="screen active">
+
+    <div class="hero">
+      <div class="eyebrow">The knowledge challenge</div>
+
+      <h1>Challenge your <span class="gradient">mind.</span></h1>
+
+      <p class="sub">
+        60 questions across technology, science and numbers.
+        Test what you know, beat the clock and learn something new.
+      </p>
+    </div>
+
+    <div class="panel setup">
+
+      <label class="field-label" for="category">
+        Choose a category
+      </label>
+
+      <select id="category">
+        <option value="All">All categories</option>
+        <option value="Computers">Computers</option>
+        <option value="The Web">The Web</option>
+        <option value="Science">Science</option>
+        <option value="Numbers">Numbers</option>
+      </select>
+
+      <label class="field-label" for="difficulty">
+        Choose difficulty
+      </label>
+
+      <select id="difficulty">
+        <option value="All">All difficulties</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <div class="stats">
+        <div class="stat">
+          <strong id="availableCount">60</strong>
+          <span>QUESTIONS</span>
+        </div>
+
+        <div class="stat">
+          <strong>15 sec</strong>
+          <span>PER QUESTION</span>
+        </div>
+
+        <div class="stat">
+          <strong>4</strong>
+          <span>OPTIONS</span>
+        </div>
+      </div>
+
+      <button class="primary" id="startBtn">
+        Start Quiz →
+      </button>
+
+      <div class="error" id="homeError"></div>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="quiz" class="screen">
+
+    <div class="quiz-head">
+      <span class="pill" id="categoryPill">Computers</span>
+      <span class="timer" id="timer">00:15</span>
+    </div>
+
+    <div class="progress-meta">
+      <span id="progressText">Question 1</span>
+      <span id="progressPercent">0%</span>
+    </div>
+
+    <div class="track">
+      <div class="bar" id="progressBar"></div>
+    </div>
+
+    <div class="panel">
+
+      <div class="question-number" id="questionNumber">
+        QUESTION 01
+      </div>
+
+      <h2 class="question" id="questionText">
+        Loading question...
+      </h2>
+
+      <div class="options" id="options"></div>
+
+      <div class="feedback" id="feedback"></div>
+
+      <div class="quiz-bottom">
+        <button class="sound" id="soundBtn">
+          🔊 Sound on
+        </button>
+
+        <button class="secondary" id="nextBtn" disabled>
+          Next question →
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RESULTS SCREEN -->
+  <section id="results" class="screen">
+
+    <div class="panel result">
+
+      <div class="result-icon">🏆</div>
+
+      <div class="eyebrow">Quiz completed</div>
+
+      <h1>Your results</h1>
+
+      <div class="score gradient" id="scorePercent">0%</div>
+
+      <p class="result-desc" id="resultMessage"></p>
+
+      <div class="result-grid">
+
+        <div class="stat">
+          <strong id="correctCount">0</strong>
+          <span>CORRECT</span>
+        </div>
+
+        <div class="stat">
+          <strong id="wrongCount">0</strong>
+          <span>INCORRECT</span>
+        </div>
+
+        <div class="stat">
+          <strong id="timeCount">0s</strong>
+          <span>TIME LEFT</span>
+        </div>
+
+      </div>
+
+      <div class="result-actions">
+        <button class="primary" id="restartBtn">
+          Play again ↻
+        </button>
+
+        <button class="secondary" id="homeBtn">
+          Home
+        </button>
+      </div>
+
+    </div>
+
+    <div class="review-title">
+      <h2>Answer review</h2>
+      <span class="pill" id="reviewCount"></span>
+    </div>
+
+    <div class="review-list" id="reviewList"></div>
+
+  </section>
+
+  <footer>
+    QUIZVERSE · Learn something new every day
+  </footer>
+
+</main>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

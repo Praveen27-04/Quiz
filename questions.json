@@ -1,0 +1,588 @@
+
+[
+  {
+    "id": 1,
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "How many bits are in a byte?",
+    "options": ["16", "32", "4", "8"],
+    "correctIndex": 3,
+    "explain": "A byte is 8 bits, enough for 256 different values."
+  },
+  {
+    "id": 2,
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Core Processing Unit", "Central Program Utility", "Computer Power Unit"],
+    "correctIndex": 0,
+    "explain": "The CPU runs the instructions of every program on the computer."
+  },
+  {
+    "id": 3,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "Which of these loses what it holds when the power goes off?",
+    "options": ["RAM", "An SSD", "A hard disk", "A USB flash drive"],
+    "correctIndex": 0,
+    "explain": "RAM is working memory: fast, but emptied when the computer is switched off."
+  },
+  {
+    "id": 4,
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "What is the binary number 1010 as a decimal number?",
+    "options": ["20", "12", "10", "8"],
+    "correctIndex": 2,
+    "explain": "In binary, 1010 means one 8, no 4, one 2 and no 1: 8 + 2 = 10."
+  },
+  {
+    "id": 5,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "Which number system uses the digits 0 to 9 and the letters A to F?",
+    "options": ["Octal", "Decimal", "Binary", "Hexadecimal"],
+    "correctIndex": 3,
+    "explain": "Hexadecimal has sixteen digits; colours on web pages, such as #FF8800, are written in it."
+  },
+  {
+    "id": 6,
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "How many different values can one byte hold?",
+    "options": ["255", "128", "256", "512"],
+    "correctIndex": 2,
+    "explain": "2 to the power 8 is 256: the values 0 to 255."
+  },
+  {
+    "id": 7,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "What does it mean when a program is open source?",
+    "options": [
+      "Nobody owns or wrote it",
+      "It has no bugs",
+      "Its source code may be read, changed and shared under its licence",
+      "It runs only on Linux"
+    ],
+    "correctIndex": 2,
+    "explain": "Open source is about the licence: anyone may study, change and share the code under its terms."
+  },
+  {
+    "id": 8,
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "Which company makes the Windows operating system?",
+    "options": ["Microsoft", "Intel", "Apple", "IBM"],
+    "correctIndex": 0,
+    "explain": "Microsoft released the first version of Windows in 1985."
+  },
+  {
+    "id": 9,
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "In programming, what is a bug?",
+    "options": [
+      "A kind of computer virus",
+      "A mistake that makes a program behave wrongly",
+      "A loop that runs fast",
+      "A note left in the code"
+    ],
+    "correctIndex": 1,
+    "explain": "Finding and fixing bugs is called debugging."
+  },
+  {
+    "id": 10,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "What does GPU stand for?",
+    "options": [
+      "Graphical Program Upload",
+      "General Purpose Utility",
+      "Graphics Processing Unit",
+      "Game Power Unit"
+    ],
+    "correctIndex": 2,
+    "explain": "A GPU does many small calculations at once, which suits pictures, games and machine learning."
+  },
+  {
+    "id": 11,
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "Which of these is a programming language?",
+    "options": ["USB", "Python", "HTTP", "JPEG"],
+    "correctIndex": 1,
+    "explain": "HTTP is a protocol, JPEG an image format and USB a kind of connection."
+  },
+  {
+    "id": 12,
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "What is the hexadecimal number FF as a decimal number?",
+    "options": ["256", "15", "255", "99"],
+    "correctIndex": 2,
+    "explain": "F is 15, so FF is 15 x 16 + 15 = 255, the largest value of one byte."
+  },
+  {
+    "id": 13,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "Which logic gate gives true only when both of its inputs are true?",
+    "options": ["AND", "NOT", "OR", "XOR"],
+    "correctIndex": 0,
+    "explain": "AND needs both; OR needs at least one; XOR needs exactly one."
+  },
+  {
+    "id": 14,
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "Who wrote what is often called the first computer program, for the Analytical Engine?",
+    "options": ["Katherine Johnson", "Marie Curie", "Grace Hopper", "Ada Lovelace"],
+    "correctIndex": 3,
+    "explain": "Ada Lovelace published her notes on Charles Babbage's Analytical Engine in 1843."
+  },
+  {
+    "id": 15,
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "What does RAM stand for?",
+    "options": [
+      "Remote Access Module",
+      "Rapid Action Memory",
+      "Read And Modify",
+      "Random Access Memory"
+    ],
+    "correctIndex": 3,
+    "explain": "Random access means any part of it can be read just as fast as any other."
+  },
+  {
+    "id": 16,
+    "category": "The Web",
+    "difficulty": "easy",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "High Transfer Machine Language",
+      "Hyperlink and Text Management Language",
+      "Home Tool Markup Language"
+    ],
+    "correctIndex": 0,
+    "explain": "HTML describes the structure of a web page: headings, paragraphs, links and so on."
+  },
+  {
+    "id": 17,
+    "category": "The Web",
+    "difficulty": "easy",
+    "question": "Which language is mainly used to style web pages, such as colours and layout?",
+    "options": ["CSS", "HTML", "SQL", "Python"],
+    "correctIndex": 0,
+    "explain": "CSS stands for Cascading Style Sheets."
+  },
+  {
+    "id": 18,
+    "category": "The Web",
+    "difficulty": "easy",
+    "question": "Which HTTP status code means Not Found?",
+    "options": ["200", "500", "301", "404"],
+    "correctIndex": 3,
+    "explain": "Codes from 400 to 499 mean the request had a problem, such as asking for a page that does not exist."
+  },
+  {
+    "id": 19,
+    "category": "The Web",
+    "difficulty": "easy",
+    "question": "Which HTTP status code means the request worked?",
+    "options": ["503", "403", "200", "302"],
+    "correctIndex": 2,
+    "explain": "200 is OK: the server sent what was asked for."
+  },
+  {
+    "id": 20,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "What does the S in HTTPS stand for?",
+    "options": ["Simple", "Secure", "Server", "Static"],
+    "correctIndex": 1,
+    "explain": "HTTPS is HTTP over an encrypted connection, so others on the network cannot read or change it."
+  },
+  {
+    "id": 21,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "Who proposed the World Wide Web, at CERN in 1989?",
+    "options": ["Bill Gates", "Vint Cerf", "Tim Berners-Lee", "Linus Torvalds"],
+    "correctIndex": 2,
+    "explain": "Tim Berners-Lee also wrote the first web browser and the first web server."
+  },
+  {
+    "id": 22,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "Which HTML element makes a link to another page?",
+    "options": ["a", "link", "href", "nav"],
+    "correctIndex": 0,
+    "explain": "The a (anchor) element makes links; href is its attribute that holds the address."
+  },
+  {
+    "id": 23,
+    "category": "The Web",
+    "difficulty": "hard",
+    "question": "Which HTTP method is normally used to send a form that creates something new?",
+    "options": ["POST", "GET", "OPTIONS", "HEAD"],
+    "correctIndex": 0,
+    "explain": "GET asks for something; POST sends data for the server to act on."
+  },
+  {
+    "id": 24,
+    "category": "The Web",
+    "difficulty": "easy",
+    "question": "Which CSS property changes the colour of text?",
+    "options": ["color", "font-color", "foreground", "text-color"],
+    "correctIndex": 0,
+    "explain": "CSS uses the American spelling: color."
+  },
+  {
+    "id": 25,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "What does URL stand for?",
+    "options": [
+      "Unified Routing Line",
+      "Uniform Resource Locator",
+      "Universal Request Link",
+      "User Resource Login"
+    ],
+    "correctIndex": 1,
+    "explain": "A URL is the address of something on the web, such as a page or an image."
+  },
+  {
+    "id": 26,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "Which JavaScript function turns JSON text into an object?",
+    "options": ["Object.fromText", "JSON.parse", "JSON.stringify", "JSON.read"],
+    "correctIndex": 1,
+    "explain": "JSON.stringify goes the other way: object to text."
+  },
+  {
+    "id": 27,
+    "category": "The Web",
+    "difficulty": "hard",
+    "question": "HTTP status codes that start with 5 mean what?",
+    "options": [
+      "The page has moved",
+      "The request worked",
+      "The request had a mistake in it",
+      "The server had a problem"
+    ],
+    "correctIndex": 3,
+    "explain": "500 to 599 are server errors; 400 to 499 are mistakes in the request."
+  },
+  {
+    "id": 28,
+    "category": "The Web",
+    "difficulty": "hard",
+    "question": "Which port does HTTPS use unless another one is given?",
+    "options": ["80", "443", "21", "8080"],
+    "correctIndex": 1,
+    "explain": "Plain HTTP uses port 80; HTTPS uses 443."
+  },
+  {
+    "id": 29,
+    "category": "The Web",
+    "difficulty": "hard",
+    "question": "Which CSS layout lays out items in rows and columns at the same time?",
+    "options": ["Grid", "Flexbox", "Inline-block", "Float"],
+    "correctIndex": 0,
+    "explain": "Flexbox works in one direction at a time; Grid works in two."
+  },
+  {
+    "id": 30,
+    "category": "The Web",
+    "difficulty": "medium",
+    "question": "What does DNS do?",
+    "options": [
+      "Turns names such as example.com into IP addresses",
+      "Encrypts web pages",
+      "Stores cookies",
+      "Makes images smaller"
+    ],
+    "correctIndex": 0,
+    "explain": "DNS, the Domain Name System, works like a phone book for the internet."
+  },
+  {
+    "id": 31,
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "What is the chemical symbol for sodium?",
+    "options": ["So", "Na", "Sd", "S"],
+    "correctIndex": 1,
+    "explain": "Na comes from natrium, the Latin name; S is sulfur."
+  },
+  {
+    "id": 32,
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which is the largest planet in our solar system?",
+    "options": ["Jupiter", "Earth", "Saturn", "Neptune"],
+    "correctIndex": 0,
+    "explain": "Jupiter is more than twice as massive as all the other planets together."
+  },
+  {
+    "id": 33,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "Which gas do plants take from the air for photosynthesis?",
+    "options": ["Hydrogen", "Nitrogen", "Oxygen", "Carbon dioxide"],
+    "correctIndex": 3,
+    "explain": "Plants use carbon dioxide, water and light to make sugar, and give off oxygen."
+  },
+  {
+    "id": 34,
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "At sea level, at what temperature does pure water boil?",
+    "options": [
+      "110 degrees Celsius",
+      "90 degrees Celsius",
+      "100 degrees Celsius",
+      "120 degrees Celsius"
+    ],
+    "correctIndex": 2,
+    "explain": "Higher up, where the air pressure is lower, water boils at a lower temperature."
+  },
+  {
+    "id": 35,
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "How many bones does an adult human body usually have?",
+    "options": ["186", "106", "206", "306"],
+    "correctIndex": 2,
+    "explain": "A baby is born with more, around 270, and some of them join together while growing."
+  },
+  {
+    "id": 36,
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which of these natural materials is the hardest?",
+    "options": ["Iron", "Diamond", "Gold", "Quartz"],
+    "correctIndex": 1,
+    "explain": "Diamond is pure carbon with every atom held tightly by four others."
+  },
+  {
+    "id": 37,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "In a plant or animal cell, where is most of the DNA kept?",
+    "options": ["The nucleus", "The cytoplasm", "The ribosomes", "The cell membrane"],
+    "correctIndex": 0,
+    "explain": "The nucleus holds the chromosomes; a little DNA is also kept in the mitochondria."
+  },
+  {
+    "id": 38,
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "About how long does light from the Sun take to reach Earth?",
+    "options": ["8 hours", "8 minutes", "8 days", "8 seconds"],
+    "correctIndex": 1,
+    "explain": "The Sun is about 150 million km away, and light covers about 300,000 km a second."
+  },
+  {
+    "id": 39,
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which gas makes up most of the air we breathe?",
+    "options": ["Carbon dioxide", "Oxygen", "Argon", "Nitrogen"],
+    "correctIndex": 3,
+    "explain": "Air is about 78 percent nitrogen and 21 percent oxygen."
+  },
+  {
+    "id": 40,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "Which blood cells carry oxygen around the body?",
+    "options": ["White blood cells", "Plasma", "Platelets", "Red blood cells"],
+    "correctIndex": 3,
+    "explain": "Red blood cells are full of haemoglobin, which binds oxygen."
+  },
+  {
+    "id": 41,
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "What is H2O better known as?",
+    "options": ["Ammonia", "Hydrogen peroxide", "Water", "Salt"],
+    "correctIndex": 2,
+    "explain": "Two hydrogen atoms and one oxygen atom; hydrogen peroxide is H2O2."
+  },
+  {
+    "id": 42,
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which force keeps the planets moving around the Sun?",
+    "options": ["Gravity", "Magnetism", "Electricity", "Friction"],
+    "correctIndex": 0,
+    "explain": "The Sun's gravity pulls on each planet and bends its path into an orbit."
+  },
+  {
+    "id": 43,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "Which vitamin does skin make when it is in sunlight?",
+    "options": ["Vitamin B12", "Vitamin C", "Vitamin D", "Vitamin A"],
+    "correctIndex": 2,
+    "explain": "Ultraviolet light starts the reaction in the skin that makes vitamin D."
+  },
+  {
+    "id": 44,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the pH of pure water at 25 degrees Celsius?",
+    "options": ["1", "7", "5", "14"],
+    "correctIndex": 1,
+    "explain": "A pH of 7 is neutral; below it is acidic and above it is alkaline."
+  },
+  {
+    "id": 45,
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "Which organ makes insulin?",
+    "options": ["The kidneys", "The pancreas", "The heart", "The liver"],
+    "correctIndex": 1,
+    "explain": "Insulin lets cells take in sugar from the blood; in type 1 diabetes the pancreas makes too little."
+  },
+  {
+    "id": 46,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is 15 percent of 200?",
+    "options": ["45", "15", "30", "20"],
+    "correctIndex": 2,
+    "explain": "10 percent of 200 is 20 and 5 percent is 10, so 15 percent is 30."
+  },
+  {
+    "id": 47,
+    "category": "Numbers",
+    "difficulty": "easy",
+    "question": "Which prime number comes next after 7?",
+    "options": ["13", "15", "11", "9"],
+    "correctIndex": 2,
+    "explain": "9 is 3 x 3 and 15 is 3 x 5, so they are not prime."
+  },
+  {
+    "id": 48,
+    "category": "Numbers",
+    "difficulty": "hard",
+    "question": "What is 2 to the power 10?",
+    "options": ["512", "1024", "100", "1000"],
+    "correctIndex": 1,
+    "explain": "Doubling 1 ten times gives 1024, which is why a kilobyte is sometimes counted as 1024 bytes."
+  },
+  {
+    "id": 49,
+    "category": "Numbers",
+    "difficulty": "easy",
+    "question": "What do the three angles of a triangle add up to?",
+    "options": ["270 degrees", "180 degrees", "360 degrees", "90 degrees"],
+    "correctIndex": 1,
+    "explain": "On a flat surface, every triangle's angles add up to 180 degrees."
+  },
+  {
+    "id": 50,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is the square root of 144?",
+    "options": ["14", "24", "11", "12"],
+    "correctIndex": 3,
+    "explain": "12 x 12 = 144."
+  },
+  {
+    "id": 51,
+    "category": "Numbers",
+    "difficulty": "hard",
+    "question": "Which number is XIV in Roman numerals?",
+    "options": ["41", "16", "9", "14"],
+    "correctIndex": 3,
+    "explain": "X is 10 and IV is 4 (one less than five)."
+  },
+  {
+    "id": 52,
+    "category": "Numbers",
+    "difficulty": "easy",
+    "question": "What is 7 x 8?",
+    "options": ["58", "54", "64", "56"],
+    "correctIndex": 3,
+    "explain": "7 x 8 = 56, and so is 8 x 7."
+  },
+  {
+    "id": 53,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is pi to two decimal places?",
+    "options": ["3.14", "3.12", "3.41", "3.16"],
+    "correctIndex": 0,
+    "explain": "Pi is the distance round a circle divided by the distance across it: about 3.14159."
+  },
+  {
+    "id": 54,
+    "category": "Numbers",
+    "difficulty": "easy",
+    "question": "How many sides does a hexagon have?",
+    "options": ["7", "6", "5", "8"],
+    "correctIndex": 1,
+    "explain": "A pentagon has 5 sides, a hexagon 6, a heptagon 7 and an octagon 8."
+  },
+  {
+    "id": 55,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is 0.25 as a fraction?",
+    "options": ["1/3", "1/4", "1/2", "1/5"],
+    "correctIndex": 1,
+    "explain": "One quarter: 1 divided by 4 is 0.25."
+  },
+  {
+    "id": 56,
+    "category": "Numbers",
+    "difficulty": "hard",
+    "question": "A coin is tossed 3 times. What is the chance of heads all 3 times?",
+    "options": ["1/6", "1/8", "1/4", "1/2"],
+    "correctIndex": 1,
+    "explain": "Each toss halves the chance: 1/2 x 1/2 x 1/2 = 1/8."
+  },
+  {
+    "id": 57,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is the remainder when 17 is divided by 5?",
+    "options": ["2", "1", "3", "4"],
+    "correctIndex": 0,
+    "explain": "5 goes into 17 three times (15), leaving 2. In JavaScript, 17 % 5 is 2."
+  },
+  {
+    "id": 58,
+    "category": "Numbers",
+    "difficulty": "hard",
+    "question": "How many minutes are there in a day?",
+    "options": ["1,240", "1,440", "1,640", "2,400"],
+    "correctIndex": 1,
+    "explain": "24 hours x 60 minutes = 1,440 minutes."
+  },
+  {
+    "id": 59,
+    "category": "Numbers",
+    "difficulty": "medium",
+    "question": "What is the mean (average) of 4, 8 and 12?",
+    "options": ["12", "6", "10", "8"],
+    "correctIndex": 3,
+    "explain": "Add them (24) and divide by how many there are (3)."
+  },
+  {
+    "id": 60,
+    "category": "Numbers",
+    "difficulty": "easy",
+    "question": "A rectangle is 6 cm long and 4 cm wide. What is its area?",
+    "options": ["10 square cm", "20 square cm", "48 square cm", "24 square cm"],
+    "correctIndex": 3,
+    "explain": "Area is length x width: 6 x 4 = 24 square centimetres."
+  }
+]

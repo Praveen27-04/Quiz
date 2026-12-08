@@ -1,0 +1,525 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --bg: #090e1c;
+  --panel: #111a2e;
+  --line: rgba(255,255,255,.09);
+  --text: #f4f7ff;
+  --muted: #9aa8c2;
+  --purple: #8b7cff;
+  --cyan: #46d9d0;
+  --green: #39d98a;
+  --red: #ff647c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 12% 0%,#202454 0,transparent 35%),
+    radial-gradient(ellipse at 100% 100%,#103d4b 0,transparent 30%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans',sans-serif;
+}
+
+button, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  width: min(100% - 32px,900px);
+  margin: auto;
+  padding: 28px 0 50px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 34px;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: 700 21px 'Space Grotesk',sans-serif;
+}
+
+.logo {
+  width: 39px;
+  height: 39px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg,var(--purple),#4e9bff);
+  font-size: 20px;
+}
+
+.top-note {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  border-radius: 30px;
+}
+
+.screen {
+  display: none;
+  animation: rise .35s ease;
+}
+
+.screen.active {
+  display: block;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero {
+  text-align: center;
+  padding: 34px 12px 25px;
+}
+
+.eyebrow {
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: 'Space Grotesk',sans-serif;
+}
+
+h1 {
+  font-size: clamp(36px,7vw,62px);
+  line-height: 1.05;
+  margin: 13px 0;
+}
+
+.gradient {
+  background: linear-gradient(90deg,#a99cff,#5ee6dc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sub {
+  color: var(--muted);
+  max-width: 540px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.panel {
+  background: linear-gradient(145deg,rgba(24,35,59,.94),rgba(14,22,40,.96));
+  border: 1px solid var(--line);
+  border-radius: 23px;
+  padding: 25px;
+  box-shadow: 0 22px 70px #0004;
+}
+
+.setup {
+  max-width: 610px;
+  margin: 0 auto;
+}
+
+.field-label {
+  display: block;
+  color: #c7d1e5;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 18px 0 9px;
+}
+
+select {
+  width: 100%;
+  background: #0d1629;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  outline: none;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  margin: 22px 0;
+}
+
+.stat {
+  background: #0c1528;
+  border: 1px solid var(--line);
+  padding: 14px 8px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font: 700 22px 'Space Grotesk';
+}
+
+.stat span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.primary, .secondary {
+  border: 0;
+  border-radius: 13px;
+  padding: 14px 20px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.primary {
+  width: 100%;
+  color: #08111f;
+  background: linear-gradient(100deg,#a99aff,#5be2d7);
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+}
+
+.secondary {
+  background: #202d48;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.error {
+  color: var(--red);
+  font-size: 13px;
+  text-align: center;
+  margin-top: 12px;
+  min-height: 18px;
+}
+
+.quiz-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.pill {
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  padding: 8px 12px;
+  color: #c6d1e8;
+  font-size: 12px;
+}
+
+.timer {
+  font: 700 17px 'Space Grotesk';
+  color: var(--cyan);
+}
+
+.timer.low {
+  color: var(--red);
+  animation: pulse .7s infinite alternate;
+}
+
+@keyframes pulse {
+  to {
+    opacity: .55;
+  }
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.track {
+  height: 7px;
+  background: #26324b;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg,var(--purple),var(--cyan));
+  transition: width .35s;
+}
+
+.question-number {
+  font-size: 12px;
+  color: var(--cyan);
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.question {
+  font: 600 clamp(22px,4vw,30px)/1.35 'Space Grotesk';
+  margin: 12px 0 23px;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+}
+
+.option {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  background: #111d33;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--text);
+  transition: .18s;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--purple);
+  transform: translateX(3px);
+}
+
+.letter {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  background: #273550;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.option.correct {
+  border-color: var(--green);
+  background: #12382f;
+}
+
+.option.wrong {
+  border-color: var(--red);
+  background: #3c1d2b;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.feedback {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #0d192b;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.6;
+  color: #cbd6e9;
+  display: none;
+}
+
+.feedback.show {
+  display: block;
+}
+
+.feedback.good {
+  border-color: #39d98a66;
+}
+
+.feedback.bad {
+  border-color: #ff647c66;
+}
+
+.feedback strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.quiz-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  gap: 12px;
+}
+
+.sound {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 12px;
+}
+
+.result {
+  text-align: center;
+}
+
+.result-icon {
+  width: 78px;
+  height: 78px;
+  border-radius: 24px;
+  margin: 0 auto 17px;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  background: linear-gradient(135deg,#8b7cff55,#46d9d055);
+}
+
+.score {
+  font: 700 clamp(45px,10vw,68px) 'Space Grotesk';
+  margin: 8px 0;
+}
+
+.result-desc {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.result-grid .stat strong {
+  font-size: 24px;
+}
+
+.result-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.result-actions > * {
+  flex: 1;
+}
+
+.review-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0 14px;
+}
+
+.review-list {
+  display: grid;
+  gap: 12px;
+}
+
+.review-item {
+  background: #0d172a;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 15px;
+}
+
+.review-item h3 {
+  font-size: 15px;
+  line-height: 1.45;
+  margin: 0 0 10px;
+}
+
+.review-item p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.review-item .right {
+  color: var(--green);
+}
+
+.review-item .wrong-text {
+  color: var(--red);
+}
+
+footer {
+  text-align: center;
+  color: #6f7d98;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media(max-width:560px) {
+  .app {
+    width: min(100% - 22px,900px);
+    padding-top: 17px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .hero {
+    padding: 25px 5px 20px;
+  }
+
+  .top-note {
+    font-size: 10px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .stats {
+    gap: 7px;
+  }
+
+  .stat {
+    padding: 12px 4px;
+  }
+
+  .stat strong {
+    font-size: 19px;
+  }
+
+  .quiz-bottom {
+    align-items: stretch;
+  }
+
+  .result-actions {
+    flex-direction: column;
+  }
+
+  .result-grid {
+    gap: 6px;
+  }
+}
